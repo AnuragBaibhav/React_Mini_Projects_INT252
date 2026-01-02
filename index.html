@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="data.js"></script>
+
+    <script>
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = {
+                name: form.querySelector('input[type="text"]').value,
+                email: form.querySelector('input[type="email"]').value,
+                password: form.querySelector('input[type="password"]').value,
+                age: form.querySelector('input[type="number"]').value
+            };
+            console.log(formData);
+        });
+    </script>
+
+<form>
+    <label for="name">Name:</label>
+    <input type="text" placeholder="Enter Name"><br>
+
+    <label for="name">Email:</label>
+    <input type="email" placeholder="Enter Email"><br>
+
+    <label for="name">Password:</label>
+    <input type="password" placeholder="Enter Password"><br> 
+    
+    <label for="name">Age:</label>
+    <input type="number" placeholder="Enter Age"><br>
+    <button>Submit</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+    <div class="overflow-x-auto">
+       <table id="data-table" class="min-w-full border border-gray-300">
+    <tr class="bg-gray-200">
+        <th class="border px-4 py-2">NAME</th>
+        <th class="border px-4 py-2">AGE</th>
+        <th class="border px-4 py-2">SECTION</th>
+        <th class="border px-4 py-2">COURSE</th>
+    </tr>
+       </table>
+    </div>
+
+    <script>
+        const data = [
+            {
+                Name: "Alice",
+                Age: 23,
+                Section: "A",
+                Course: "Math"
+            },
+            {
+                Name: "Bob",
+                Age: 25,
+                Section: "B",
+                Course: "Science"
+            }
+        ];
+
+        const rows = data.map(ram => {
+            return `<tr>
+                <td class="border px-4 py-2 ">${ram.Name}</td>
+                <td class="border px-4 py-2">${ram.Age}</td>
+                <td class="border px-4 py-2">${ram.Section}</td>
+                <td class="border px-4 py-2">${ram.Course}</td>
+            </tr>`;
+        }).join('');
+
+        //element.innerHTML+=rows.join('');
+
+        document.getElementById('data-table').insertAdjacentHTML('beforeend', rows);
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a1a] text-white">
+    <!-- Navigation -->
+    <nav class="flex items-center justify-between px-8 py-6">
+        <div class="flex items-center">
+            <div class="text-2xl font-bold">4</div>
+        </div>
+        
+        <div class="flex items-center gap-8">
+            <a href="#" class="text-gray-300 hover:text-white transition-colors text-sm">Product</a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors text-sm">Pricing</a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors text-sm">Company</a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors text-sm">Changelog</a>
+        </div>
+        
+        <button class="bg-white text-black px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-100 transition-colors">
+            Contact Us
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative flex items-center justify-center min-h-[calc(100vh-100px)] overflow-hidden">
+        <!-- Gradient Background -->
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="relative w-full h-full max-w-4xl">
+                <!-- Top gradient glow -->
+                <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-purple-600 opacity-60 blur-[120px] rounded-full"></div>
+                
+                <!-- Bottom gradient glow -->
+                <div class="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-purple-600 opacity-60 blur-[120px] rounded-full"></div>
+                
+                <!-- Center horizontal glow -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[100px] bg-purple-500 opacity-40 blur-[100px]"></div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center px-4">
+            <!-- Small label -->
+            <div class="flex items-center justify-center gap-2 mb-8">
+                <span class="text-gray-400 text-sm">← One Step</span>
+                <span class="text-gray-500 text-sm">●</span>
+                <span class="text-gray-400 text-sm">Seamless →</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 tracking-tight">
+                Comprehensive Payment<br>
+                Infrastructure
+            </h1>
+
+            <!-- Subheading -->
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto">
+                Shaping the future of payments with next-level technology
+            </p>
+        </div>
+    </div>
+</body>
+</html>

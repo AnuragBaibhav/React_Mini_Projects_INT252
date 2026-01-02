@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Use the official Tailwind Play CDN for quick prototypes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <div class="flex flex-col justify-evenly items-center p-4 bg-red-500">
+        <input type="text" id="name" class="border px-4 py-2 text-xl bg-slate-200 m-2" placeholder="Enter Name"/>
+        <input type="number" id="age" class="border px-4 py-2 text-xl bg-slate-200 m-2" placeholder="Enter Age"/>
+        <input type="text" id="section" class="border px-4 py-2 text-xl bg-slate-200 m-2" placeholder="Enter Section"/>
+        <input type="text" id="course" class="border px-4 py-2 text-xl bg-slate-200 m-2" placeholder="Enter Course"/>
+        <button onclick="handleClick()" class="border bg-slate-200 rounded px-4 py-2">Click to Add</button>
+    </div>
+
+    <!-- <div id="result">
+        <ul>
+            <li>Name: </li>
+        </ul>
+    </div> -->
+    <script>
+        let data=[];
+        function handleClick() {
+            let name = document.getElementById("name").value;
+            let age = document.getElementById("age").value;     
+            let section = document.getElementById("section").value;
+            let course = document.getElementById("course").value;
+            let obj = {
+                Name: name,
+                Age: age,
+                Section: section,
+                Course: course
+            };
+            data.push(obj);
+            console.log(data);
+            document.getElementById("name").value = "";
+            document.getElementById("age").value = "";
+            document.getElementById("section").value = "";
+            document.getElementById("course").value = "";
+
+            // let Name=document.querySelector("#result ul");
+            // console.log(Name.value);
+            // data.push(Name);
+            // console.log(data);
+            // Name.value="";
+            // result.innerHTML='';
+            // data.forEach(function(el){
+            //     result.innerHTML+=`<ul>
+            //     <li>Name: ${el.Name}</li>
+            //     <li>Age: ${el.Age}</li>
+            //     <li>Section: ${el.Section}</li>
+            //     <li>Course: ${el.Course}</li>
+            //     </ul>`;
+            // });
+        }
+
+
+    </script>
+</body>
+</html>
